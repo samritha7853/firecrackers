@@ -1,0 +1,125 @@
+.firework-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--color-bg-elevated);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: 3px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.firework-card:hover,
+.firework-card--active {
+  border-color: var(--color-border);
+}
+
+.firework-card__media {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: var(--color-bg-warm);
+}
+
+.firework-card__image,
+.firework-card__video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.6s cubic-bezier(0.4, 0, 0.2, 1),
+    transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.firework-card__image {
+  z-index: 1;
+}
+
+.firework-card__video {
+  z-index: 2;
+  opacity: 0;
+}
+
+.firework-card:hover .firework-card__image,
+.firework-card--active .firework-card__image {
+  opacity: 0;
+  transform: scale(1.04);
+}
+
+.firework-card:hover .firework-card__video,
+.firework-card--active .firework-card__video {
+  opacity: 1;
+  transform: scale(1.02);
+}
+
+.firework-card__overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  display: flex;
+  align-items: flex-end;
+  padding: 1rem;
+  background: linear-gradient(
+    180deg,
+    transparent 50%,
+    rgba(12, 11, 10, 0.7) 100%
+  );
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity var(--transition-fast);
+}
+
+.firework-card:hover .firework-card__overlay,
+.firework-card--active .firework-card__overlay {
+  opacity: 1;
+}
+
+.firework-card__category {
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+}
+
+.firework-card__info {
+  padding: 1rem 1.1rem 1.15rem;
+}
+
+.firework-card__name {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-weight: 500;
+  color: var(--color-ivory);
+  margin-bottom: 0.35rem;
+}
+
+.firework-card__desc {
+  font-size: 0.85rem;
+  line-height: 1.55;
+  color: var(--color-ivory-dim);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .firework-card__image,
+  .firework-card__video {
+    transition: none;
+  }
+
+  .firework-card:hover .firework-card__image,
+  .firework-card--active .firework-card__image {
+    opacity: 1;
+    transform: none;
+  }
+
+  .firework-card__video {
+    display: none;
+  }
+}
+
+@media (hover: none) {
+  .firework-card__overlay {
+    opacity: 1;
+  }
+}

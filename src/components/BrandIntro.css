@@ -1,0 +1,20 @@
+.brand-intro {
+  padding: var(--section-padding-y) 0;
+  background: var(--color-bg);
+  border-top: 1px solid var(--color-border-subtle);
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.brand-intro__inner {
+  max-width: 680px;
+}
+
+.brand-intro__heading {
+  margin-bottom: 1rem;
+}
+
+.brand-intro__text {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--color-ivory-muted);
+}
