@@ -1,5 +1,5 @@
 import './Hero.css';
-import heroVideo from '../assets/vid8.mp4';
+import heroVideo from '../assets/Vid8.opt.mp4';
 
 export default function Hero() {
   return (

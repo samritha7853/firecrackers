@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { useInView } from '../hooks/useInView';
 import './CinematicVideo.css';
-import cinematicVideo from '../assets/cinematic.mp4';
+import cinematicVideo from '../assets/Cinematic.mp4';
 
 export default function CinematicVideo() {
   const videoRef = useRef(null);
