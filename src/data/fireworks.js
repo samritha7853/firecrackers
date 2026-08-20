@@ -8,15 +8,15 @@ import img7 from '../assets/img7.jpg';
 import img8 from '../assets/img8.jpg';
 import img9 from '../assets/img9.jpg';
 
-import vid1 from '../assets/vid1.opt.mp4';
-import vid2 from '../assets/vid2.opt.mp4';
-import vid3 from '../assets/vid3.opt.mp4';
-import vid4 from '../assets/vid4.opt.mp4';
-import vid5 from '../assets/vid5.opt.mp4';
-import vid6 from '../assets/vid6.opt.mp4';
-import vid7 from '../assets/vid7.opt.mp4';
-import vid8 from '../assets/vid8.opt.mp4';
-import vid9 from '../assets/vid9.opt.mp4';
+import vid1 from '../assets/Vid1.opt.mp4';
+import vid2 from '../assets/Vid2.opt.mp4';
+import vid3 from '../assets/Vid3.opt.mp4';
+import vid4 from '../assets/Vid4.opt.mp4';
+import vid5 from '../assets/Vid5.opt.mp4';
+import vid6 from '../assets/Vid6.opt.mp4';
+import vid7 from '../assets/Vid7.opt.mp4';
+import vid8 from '../assets/Vid8.opt.mp4';
+import vid9 from '../assets/Vid9.opt.mp4';
 
 export const fireworks = [
   {
